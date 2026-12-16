@@ -8,6 +8,8 @@
 
 * **Рабочий ноутбук (Google Colab):** [`lab_adsorption_student.ipynb`](https://colab.research.google.com/github/equilibre02/adsorption-colab-lab/blob/main/lab_adsorption_student.ipynb)
 * **Методические указания (Word):** [`lab_manual.docx`](https://github.com/equilibre02/adsorption-colab-lab/raw/main/lab_manual.docx)
+* **Методические указания (PDF):** [`lab_manual.pdf`](https://github.com/equilibre02/adsorption-colab-lab/raw/main/lab_manual.pdf)
+* **Лицензия:** [`LICENSE`](https://github.com/equilibre02/adsorption-colab-lab/blob/main/LICENSE)
 
 ## Объекты исследования
 
@@ -19,6 +21,6 @@
 
 ## Быстрый старт
 
-1. Скачайте методичку [`lab_manual.docx`](https://github.com/equilibre02/adsorption-colab-lab/raw/main/lab_manual.docx) — в ней приведены вся теория, формулы для кода и первичные справочные таблицы.
-2. Нажмите кнопку **Open in Colab** выше (или откройте `lab_adsorption_student.ipynb` напрямую в Google Colab) и сохраните копию блокнота себе: **`Файл -> Сохранить копию на Диске`**.
-3. Последовательно заполняйте и запускайте блоки **1–10** сверху вниз, сверяясь с автоматическими самопроверками под каждым блоком.
+1. Откройте методичку [`lab_manual.pdf`](https://github.com/equilibre02/adsorption-colab-lab/raw/main/lab_manual.pdf) или скачайте [`lab_manual.docx`](https://github.com/equilibre02/adsorption-colab-lab/raw/main/lab_manual.docx) — в ней приведены вся теория, формулы для кода и первичные справочные таблицы (раздел 3).
+2. Нажмите кнопку **Open in Colab** выше и сохраните копию блокнота себе: **`Файл -> Сохранить копию на Диске`**.
+3. Последовательно заполняйте параметры/формулы и запускайте блоки **1–10** сверху вниз, сверяясь с автоматическими самопроверками под каждым блоком (в завершении работы Блок 10 экспортирует сводную таблицу в `outputs/summary.csv` и строит графики Вант–Гоффа).
